@@ -115,41 +115,98 @@ section.deep .footer{color:#8FB6B2;}
 *{-webkit-font-smoothing:antialiased}
 html,body{margin:0;padding:0;height:100%;background:#071F24;overflow:hidden;
   font-family:'Public Sans',Verdana,sans-serif}
-#stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
-#frame{width:1920px;height:1080px;position:relative;transform-origin:center center;
+
+/* El marco se centra con posicionamiento absoluto, nunca con flex:
+   un elemento mas grande que la ventana se recorta si se centra con flex. */
+#stage{position:fixed;left:0;right:0;top:0;bottom:56px;overflow:hidden}
+#frame{position:absolute;left:50%;top:50%;width:1920px;height:1080px;
+  transform-origin:center center;will-change:transform;
   box-shadow:0 24px 80px rgba(0,0,0,.45);border-radius:4px;overflow:hidden}
-#frame > section{position:absolute;inset:0;display:none}
+#frame > section{position:absolute;left:0;top:0;width:1920px;height:1080px;display:none}
 #frame > section.on{display:flex}
-#frame > section.on{animation:fade .28s ease both}
-@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* --- Animaciones --- */
+@keyframes inNext{from{opacity:0;transform:translateX(90px) scale(.98)}
+                  to{opacity:1;transform:none}}
+@keyframes inPrev{from{opacity:0;transform:translateX(-90px) scale(.98)}
+                  to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes soft{from{opacity:0}to{opacity:1}}
+@keyframes growX{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
+
+:root{--ease:cubic-bezier(.22,.61,.36,1)}
+#frame > section.on.next{animation:inNext .44s var(--ease) both}
+#frame > section.on.prev{animation:inPrev .44s var(--ease) both}
+section.on .head{animation:rise .5s var(--ease) .08s both}
+section.on .rule{animation:growX .5s var(--ease) .22s both;transform-origin:left center}
+section.on .body > *{animation:rise .52s var(--ease) both}
+section.on .body > *:nth-child(1){animation-delay:.16s}
+section.on .body > *:nth-child(2){animation-delay:.24s}
+section.on .body > *:nth-child(3){animation-delay:.32s}
+section.on .body > *:nth-child(4){animation-delay:.40s}
+section.on .body > *:nth-child(5){animation-delay:.48s}
+section.on .body > *:nth-child(6){animation-delay:.56s}
+section.on .card{animation:rise .5s var(--ease) both}
+section.on .card:nth-child(1){animation-delay:.26s}
+section.on .card:nth-child(2){animation-delay:.34s}
+section.on .card:nth-child(3){animation-delay:.42s}
+section.on .card:nth-child(4){animation-delay:.50s}
+section.on .stepnum{animation:pop .45s var(--ease) .40s both}
+section.on .bar-fill{transform-origin:left center;
+  animation:growX .75s var(--ease) .42s both}
+section.on table tr{animation:soft .5s var(--ease) both}
+section.on table tr:nth-child(1){animation-delay:.20s}
+section.on table tr:nth-child(2){animation-delay:.27s}
+section.on table tr:nth-child(3){animation-delay:.34s}
+section.on table tr:nth-child(4){animation-delay:.41s}
+section.on table tr:nth-child(5){animation-delay:.48s}
+section.on table tr:nth-child(6){animation-delay:.55s}
+section.on table tr:nth-child(7){animation-delay:.62s}
+section.on table tr:nth-child(8){animation-delay:.69s}
+section.on table tr:nth-child(9){animation-delay:.76s}
+section.on .footer{animation:soft .6s var(--ease) .5s both}
+
+@media (prefers-reduced-motion: reduce){
+  #frame > section.on.next,#frame > section.on.prev,
+  section.on .head,section.on .rule,section.on .body > *,section.on .card,
+  section.on .stepnum,section.on .bar-fill,section.on table tr,section.on .footer{
+    animation:none!important}
+}
 
 #bar{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;
   gap:14px;padding:0 18px;background:rgba(7,31,36,.92);color:#BFD8D5;font-size:14px;
-  box-sizing:border-box;transition:transform .25s ease}
+  box-sizing:border-box;transition:transform .25s ease;z-index:6}
 #bar.hide{transform:translateY(100%)}
-#bar a{background:#123F47;color:#E6F6F4;text-decoration:none;border:1px solid #2C6670;border-radius:8px;height:36px;padding:0 14px;display:inline-flex;align-items:center}
-#bar a:hover{background:#16A39B;border-color:#16A39B;color:#fff}
 #bar button{background:#123F47;color:#E6F6F4;border:1px solid #2C6670;border-radius:8px;
-  height:36px;min-width:44px;padding:0 14px;font:inherit;cursor:pointer}
-#bar button:hover{background:#16A39B;border-color:#16A39B;color:#fff}
+  height:36px;min-width:44px;padding:0 14px;font:inherit;cursor:pointer;
+  transition:background .18s ease,border-color .18s ease}
+#bar button:hover:not(:disabled){background:#16A39B;border-color:#16A39B;color:#fff}
 #bar button:disabled{opacity:.35;cursor:default}
 #count{font-variant-numeric:tabular-nums;min-width:62px;text-align:center}
 #title{flex:1;color:#8FB6B2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #dots{display:flex;gap:6px}
-#dots span{width:9px;height:9px;border-radius:5px;background:#2C6670;cursor:pointer}
+#dots span{width:9px;height:9px;border-radius:5px;background:#2C6670;cursor:pointer;
+  transition:width .25s var(--ease),background .25s ease}
 #dots span.on{background:#16A39B;width:22px}
 #progress{position:fixed;left:0;bottom:56px;height:3px;background:#16A39B;
-  transition:width .25s ease;z-index:5}
+  transition:width .35s var(--ease);z-index:7}
 #notes{position:fixed;left:0;right:0;bottom:56px;max-height:34vh;overflow:auto;
   background:rgba(10,46,54,.97);color:#CFE6E3;padding:18px 22px;font-size:15px;
-  line-height:1.5;display:none;border-top:2px solid #16A39B}
-#notes.on{display:block}
+  line-height:1.5;display:none;border-top:2px solid #16A39B;z-index:6}
+#notes.on{display:block;animation:rise .3s var(--ease) both}
 #notes b{color:#6FD0C8}
-@media print{#bar,#progress,#notes{display:none}
-  html,body{background:#fff;overflow:visible}
-  #stage{position:static}
-  #frame{transform:none!important;box-shadow:none}
-  #frame > section{position:static;display:flex!important;page-break-after:always}}
+
+@media print{
+  #bar,#progress,#notes{display:none}
+  html,body{background:#fff;overflow:visible;height:auto}
+  #stage{position:static;overflow:visible}
+  #frame{position:static;transform:none!important;box-shadow:none;width:1920px;height:auto}
+  #frame > section{position:static;display:flex!important;page-break-after:always;
+    animation:none!important}
+  section .head,section .body > *,section .card,section .bar-fill,
+  section table tr,section .footer,section .stepnum,section .rule{animation:none!important}
+}
 
 </style>
 </head>
@@ -480,6 +537,7 @@ html,body{margin:0;padding:0;height:100%;background:#071F24;overflow:hidden;
 
 (function(){
   var NAV = [{"n": 1, "t": "Portada", "note": "Presento la cartilla: trata el agua de lavado de marmitas y utensilios en una planta de cosméticos de Buenaventura. La idea central es que el tratamiento al final del tubo nunca reemplaza una buena práctica en el puesto de trabajo."}, {"n": 2, "t": "Diagnóstico", "note": "Cuatro cifras de entrada: de dónde viene el agua, cuánta se descarga, qué carga lleva y qué falta hoy."}, {"n": 3, "t": "Caracterización", "note": "Dos parámetros cumplen y cinco incumplen. El pH y la temperatura no son el problema: lo es la carga orgánica, las grasas y los tensoactivos."}, {"n": 4, "t": "Brecha normativa", "note": "Los tensoactivos y las grasas son los peores: más de cuatro y casi cuatro veces el límite. Ambos vienen directamente del producto cosmético arrastrado en el lavado, y eso golpea al mismo tiempo al ambiente y a la seguridad del turno."}, {"n": 5, "t": "Ruta de las 9R", "note": "Cada nivel tiene su justificación. Lo importante es el orden: nunca saltar a tratar sin haber rechazado y reducido antes."}, {"n": 6, "t": "Tren de tratamiento", "note": "A diferencia de los residuos sólidos, el agua de lavado exige conducción cerrada y tratamiento escalonado. El gestor definitivo de lodos todavía está por contratar."}, {"n": 7, "t": "Monitoreo y contingencias", "note": "El muestreo sin bitácora del lote no sirve para decidir nada. Y las dos emergencias previsibles deben estar ensayadas por la brigada antes de que ocurran."}, {"n": 8, "t": "SG-SST y plan 2027", "note": "El ancho de cada barra muestra cuánto peso debe tener cada nivel. Abajo, las tres actividades concretas con responsable, plazo, recurso e indicador: sin eso el plan no es auditable."}, {"n": 9, "t": "Medición de eficacia", "note": "Dos indicadores de resultado, no de actividad. La meta es simplemente cumplir la norma: bajar la DBO a menos de 375 y la DQO a menos de 750."}, {"n": 10, "t": "Mi aporte a Buenaventura", "note": "Cierro conectando el vertimiento de la planta con un problema real del distrito, y con dos acciones dentro de la planta y una hacia la comunidad, cada una con responsable y mes."}];
+  var stage = document.getElementById('stage');
   var frame = document.getElementById('frame');
   var secs  = Array.prototype.slice.call(frame.querySelectorAll('section'));
   var count = document.getElementById('count');
@@ -490,45 +548,64 @@ html,body{margin:0;padding:0;height:100%;background:#071F24;overflow:hidden;
   var prog  = document.getElementById('progress');
   var notes = document.getElementById('notes');
   var bar   = document.getElementById('bar');
-  var cur = 0;
+  var cur = 0, scale = 1;
 
   secs.forEach(function(_, i){
     var d = document.createElement('span');
-    d.title = 'Diapositiva ' + (i+1);
+    d.title = 'Diapositiva ' + (i + 1);
     d.addEventListener('click', function(){ go(i); });
     dots.appendChild(d);
   });
 
+  // La diapositiva mide 1920x1080. La reducimos para que quepa ENTERA
+  // en la ventana, y la centramos con translate para que nunca se recorte.
   function fit(){
-    var pad = bar.classList.contains('hide') ? 0 : 56;
-    var w = window.innerWidth, h = window.innerHeight - pad;
-    var s = Math.min(w / 1920, h / 1080);
-    frame.style.transform = 'scale(' + s + ')';
-    document.getElementById('stage').style.paddingBottom = pad + 'px';
+    var hidden = bar.classList.contains('hide');
+    stage.style.bottom = hidden ? '0px' : '56px';
+    prog.style.bottom  = hidden ? '0px' : '56px';
+    var w = stage.clientWidth, h = stage.clientHeight;
+    scale = Math.min(w / 1920, h / 1080);
+    frame.style.transform = 'translate(-50%, -50%) scale(' + scale + ')';
   }
 
   function go(i, push){
-    cur = Math.max(0, Math.min(secs.length - 1, i));
-    secs.forEach(function(s, k){ s.classList.toggle('on', k === cur); });
-    Array.prototype.forEach.call(dots.children, function(d, k){ d.classList.toggle('on', k === cur); });
-    count.textContent = (cur + 1) + ' / ' + secs.length;
-    title.textContent = NAV[cur].t;
-    prevB.disabled = cur === 0;
-    nextB.disabled = cur === secs.length - 1;
-    prog.style.width = ((cur + 1) / secs.length * 100) + '%';
-    notes.innerHTML = '<b>Notas:</b> ' + (NAV[cur].note || '—');
+    var target = Math.max(0, Math.min(secs.length - 1, i));
+    if (target === cur && push === false) { paint(target, 'next'); return; }
+    var dir = target >= cur ? 'next' : 'prev';
+    cur = target;
+    paint(cur, dir);
     if (push !== false) history.replaceState(null, '', '#slide-' + (cur + 1));
-    document.title = NAV[cur].t + ' · Gotas que cuidan el trabajo y la ciudad';
+  }
+
+  function paint(i, dir){
+    secs.forEach(function(s, k){
+      s.classList.remove('on', 'next', 'prev');
+      if (k === i) { s.classList.add('on', dir); }
+    });
+    Array.prototype.forEach.call(dots.children, function(d, k){
+      d.classList.toggle('on', k === i);
+    });
+    count.textContent = (i + 1) + ' / ' + secs.length;
+    title.textContent = NAV[i].t;
+    prevB.disabled = i === 0;
+    nextB.disabled = i === secs.length - 1;
+    prog.style.width = ((i + 1) / secs.length * 100) + '%';
+    notes.innerHTML = '<b>Notas:</b> ' + (NAV[i].note || '—');
+    document.title = NAV[i].t + ' · Gotas que cuidan el trabajo y la ciudad';
   }
 
   function fromHash(){
     var m = /#slide-(\d+)/.exec(location.hash);
-    go(m ? parseInt(m[1], 10) - 1 : 0, false);
+    var i = m ? parseInt(m[1], 10) - 1 : 0;
+    cur = Math.max(0, Math.min(secs.length - 1, i));
+    paint(cur, 'next');
   }
 
   prevB.addEventListener('click', function(){ go(cur - 1); });
   nextB.addEventListener('click', function(){ go(cur + 1); });
-  document.getElementById('notesB').addEventListener('click', function(){ notes.classList.toggle('on'); });
+  document.getElementById('notesB').addEventListener('click', function(){
+    notes.classList.toggle('on');
+  });
   document.getElementById('fullB').addEventListener('click', function(){
     if (document.fullscreenElement) document.exitFullscreen();
     else document.documentElement.requestFullscreen();
@@ -545,8 +622,8 @@ html,body{margin:0;padding:0;height:100%;background:#071F24;overflow:hidden;
   });
 
   var x0 = null;
-  frame.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
-  frame.addEventListener('touchend', function(e){
+  stage.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
+  stage.addEventListener('touchend', function(e){
     if (x0 === null) return;
     var dx = e.changedTouches[0].clientX - x0;
     if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1));
@@ -554,9 +631,13 @@ html,body{margin:0;padding:0;height:100%;background:#071F24;overflow:hidden;
   }, {passive:true});
 
   window.addEventListener('resize', fit);
+  window.addEventListener('orientationchange', fit);
   window.addEventListener('hashchange', fromHash);
-  document.addEventListener('fullscreenchange', fit);
-  fit(); fromHash();
+  document.addEventListener('fullscreenchange', function(){ setTimeout(fit, 60); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+
+  fit();
+  fromHash();
 })();
 
 </script>
