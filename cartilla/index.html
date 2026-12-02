@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Luis Fernando Trujillo Valarezo">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Public+Sans:wght@400;600&display=swap">
+<title>Cartilla GIR · Corriente C6 — Residuos líquidos</title>
+<meta name="description" content="Cartilla digital de Gestión Integral de Residuos: manejo del agua de lavado (Corriente C6) en Belleza Natural Cosméticos S.A.S., Buenaventura. UNIMINUTO 2026.">
+<style>
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#071F24;
+  font-family:'Public Sans',Verdana,sans-serif}
+p{margin:0}
+h1,h2,h3,h4{margin:0;font-family:'Rubik',Arial,sans-serif}
+td,th{text-align:left}
+a{color:#0E7C76}
+#wrap{display:flex;flex-direction:column;align-items:center;gap:26px;padding:84px 16px 60px}
+.page{box-shadow:0 18px 60px rgba(0,0,0,.45);flex:none}
+#topbar{position:fixed;top:0;left:0;right:0;height:56px;z-index:10;
+  background:rgba(7,31,36,.95);display:flex;align-items:center;gap:10px;padding:0 18px;
+  color:#BFD8D5;font-size:14px}
+#topbar .brand{flex:1;color:#8FB6B2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#topbar a,#topbar button{background:#123F47;color:#E6F6F4;text-decoration:none;
+  border:1px solid #2C6670;border-radius:8px;height:36px;padding:0 14px;font:inherit;
+  display:inline-flex;align-items:center;cursor:pointer}
+#topbar a:hover,#topbar button:hover{background:#16A39B;border-color:#16A39B;color:#fff}
+#topbar a.on{background:#16A39B;border-color:#16A39B;color:#fff}
+@media (max-width:860px){
+  #wrap{padding:70px 0 40px;gap:14px}
+  .page{transform-origin:top center}
+}
+@media print{
+  #topbar{display:none}
+  html,body{background:#fff}
+  #wrap{padding:0;gap:0}
+  .page{box-shadow:none;transform:none!important;page-break-after:always;margin:0}
+  @page{size:A4 portrait;margin:0}
+}
+
+</style>
+</head>
+<body>
+<div id="topbar">
+  <span class="brand">Gotas que cuidan el trabajo y la ciudad · Corriente C6</span>
+  <a href="../">Presentación</a>
+  <a href="./" class="on">Cartilla</a>
+  <button onclick="window.print()">Imprimir / PDF</button>
+</div>
+<div id="wrap">
+<div class="page"><div style="width: 794px; height: 1123px; box-sizing: border-box; background: #F2F7F5; font-family: 'Public Sans', Verdana, sans-serif; color: #2F5257; display: flex; flex-direction: column">
+
+  <div style="background: #0A2E36; padding: 44px 52px 40px 52px; display: flex; flex-direction: column; gap: 14px">
+    <p style="font-family: 'Rubik', Arial, sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #6FD0C8">Cartilla digital · Gestión Integral de Residuos</p>
+    <h1 style="font-size: 38px; line-height: 1.12; font-weight: 700; color: #FFFFFF">Gotas que cuidan el trabajo y la ciudad</h1>
+    <p style="font-size: 14px; line-height: 1.5; color: #CFE6E3; max-width: 620px">Manejo del agua de lavado en <b style="color:#FFFFFF">Belleza Natural Cosméticos S.A.S.</b> — guía práctica para reducir la carga contaminante en la fuente, cumplir la norma ambiental, articular el SG-SST y proteger los cuerpos de agua de Buenaventura.</p>
+    <div style="display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap">
+      <span style="background:#16A39B;color:#FFFFFF;border-radius:999px;padding:6px 14px;font-size:11px;font-weight:600">Corriente C6 · Residuos líquidos</span>
+      <span style="border:1px solid #4E8C88;color:#CFE6E3;border-radius:999px;padding:6px 14px;font-size:11px">38 trabajadores · un turno</span>
+      <span style="border:1px solid #4E8C88;color:#CFE6E3;border-radius:999px;padding:6px 14px;font-size:11px">6 m³/día</span>
+    </div>
+  </div>
+
+  <div style="padding: 26px 52px 0 52px; display: flex; flex-direction: column; gap: 20px; flex-grow: 1">
+
+    <table style="width:100%;border-collapse:collapse;font-size:12px">
+      <tbody>
+        <tr><td style="padding:7px 10px 7px 0;color:#0E7C76;font-weight:600;width:34%;border-bottom:1px solid #D7E7E3">Autor de la cartilla</td><td style="padding:7px 0;border-bottom:1px solid #D7E7E3">Luis Fernando Trujillo Valarezo</td></tr>
+        <tr><td style="padding:7px 10px 7px 0;color:#0E7C76;font-weight:600;border-bottom:1px solid #D7E7E3">Empresa analizada</td><td style="padding:7px 0;border-bottom:1px solid #D7E7E3">Belleza Natural Cosméticos S.A.S. (Empresa 03 — 38 trabajadores, un turno)</td></tr>
+        <tr><td style="padding:7px 10px 7px 0;color:#0E7C76;font-weight:600;border-bottom:1px solid #D7E7E3">Corriente de residuo</td><td style="padding:7px 0;border-bottom:1px solid #D7E7E3">Residuos líquidos — agua de lavado de tanques y utensilios (Corriente C6)</td></tr>
+        <tr><td style="padding:7px 10px 7px 0;color:#0E7C76;font-weight:600;border-bottom:1px solid #D7E7E3">Programa y curso</td><td style="padding:7px 0;border-bottom:1px solid #D7E7E3">Administración en Seguridad y Salud en el Trabajo · Electiva 2 CP (NRC 60-94107)</td></tr>
+        <tr><td style="padding:7px 10px 7px 0;color:#0E7C76;font-weight:600;border-bottom:1px solid #D7E7E3">Institución y sede</td><td style="padding:7px 0;border-bottom:1px solid #D7E7E3">Corporación Universitaria Minuto de Dios – UNIMINUTO (Buenaventura, Valle del Cauca)</td></tr>
+        <tr><td style="padding:7px 10px 7px 0;color:#0E7C76;font-weight:600;border-bottom:1px solid #D7E7E3">Docente</td><td style="padding:7px 0;border-bottom:1px solid #D7E7E3">Diana Mildred Asprilla Caicedo</td></tr>
+        <tr><td style="padding:7px 10px 7px 0;color:#0E7C76;font-weight:600">Fecha de entrega</td><td style="padding:7px 0">Diciembre de 2026</td></tr>
+      </tbody>
+    </table>
+
+    <div>
+      <h2 style="font-size:19px;font-weight:700;color:#0A2E36;margin-bottom:8px">¿Para quién es esta guía y qué aprenderás?</h2>
+      <div style="width:60px;height:4px;background:#16A39B;border-radius:2px;margin-bottom:12px"></div>
+      <p style="font-size:13.5px;line-height:1.55">Esta cartilla está diseñada para los trabajadores de <b style="color:#0A2E36">producción, mantenimiento y brigadistas</b> de Belleza Natural Cosméticos S.A.S., así como para los vecinos de Buenaventura. Muestra paso a paso qué pasa con el agua que usamos al lavar las marmitas y utensilios donde elaboramos champú, acondicionador, crema corporal y jabón líquido, y cómo evitar que los residuos contaminen el alcantarillado.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:10px">
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-top:4px solid #16A39B;border-radius:8px;padding:12px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:10px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#0E7C76;margin-bottom:5px">Pág. 2</p>
+        <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:4px">Diagnóstico</h3>
+        <p style="font-size:11.5px;line-height:1.4">Origen, cifras y Res. 631</p>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-top:4px solid #16A39B;border-radius:8px;padding:12px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:10px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#0E7C76;margin-bottom:5px">Pág. 3</p>
+        <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:4px">Ruta 9R</h3>
+        <p style="font-size:11.5px;line-height:1.4">Evitar y reducir antes de tratar</p>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-top:4px solid #16A39B;border-radius:8px;padding:12px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:10px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#0E7C76;margin-bottom:5px">Pág. 4</p>
+        <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:4px">Control</h3>
+        <p style="font-size:11.5px;line-height:1.4">Tratamiento, monitoreo y emergencias</p>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-top:4px solid #16A39B;border-radius:8px;padding:12px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:10px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#0E7C76;margin-bottom:5px">Págs. 5–6</p>
+        <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:4px">Acción</h3>
+        <p style="font-size:11.5px;line-height:1.4">SG-SST, eficacia y Buenaventura</p>
+      </div>
+    </div>
+
+    <div style="background:#D4EBE8;border-left:6px solid #16A39B;border-radius:0 8px 8px 0;padding:16px 20px">
+      <h3 style="font-size:13px;font-weight:700;color:#0A2E36;margin-bottom:6px">Idea central de la cartilla</h3>
+      <p style="font-size:13px;line-height:1.55">El tratamiento al final del tubo <b style="color:#0A2E36">nunca reemplaza</b> una buena práctica en el puesto de trabajo. Raspar en seco los restos de crema o jabón antes de abrir la llave evita que el producto termine contaminando la ciudad.</p>
+    </div>
+
+    <div style="display:flex;gap:10px;align-items:stretch">
+      <div style="flex-grow:1;background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:14px;text-align:center">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:24px;font-weight:700;color:#0A2E36">6 m³</p>
+        <p style="font-size:11px;line-height:1.35;margin-top:3px">de agua de lavado descargados cada día</p>
+      </div>
+      <div style="flex-grow:1;background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:14px;text-align:center">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:24px;font-weight:700;color:#C97A14">5 de 7</p>
+        <p style="font-size:11px;line-height:1.35;margin-top:3px">parámetros medidos incumplen la norma</p>
+      </div>
+      <div style="flex-grow:1;background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:14px;text-align:center">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:24px;font-weight:700;color:#0E7C76">3</p>
+        <p style="font-size:11px;line-height:1.35;margin-top:3px">acciones propias para Buenaventura</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="padding: 14px 52px 20px 52px; display: flex; justify-content: space-between; font-size: 10px; color: #5B7E82; border-top: 1px solid #D7E7E3; margin: 0 0 0 0">
+    <span>Cartilla GIR · Corriente C6 (Residuos Líquidos) · Luis Fernando Trujillo</span>
+    <span>Página 1 de 6</span>
+  </div>
+
+</div></div>
+<div class="page"><div style="width: 794px; height: 1123px; box-sizing: border-box; background: #F2F7F5; font-family: 'Public Sans', Verdana, sans-serif; color: #2F5257; display: flex; flex-direction: column">
+
+  <div style="background:#0A2E36;padding:18px 52px;display:flex;justify-content:space-between;align-items:center">
+    <h2 style="font-size:19px;font-weight:700;color:#FFFFFF">1. La corriente: agua de lavado (C6)</h2>
+    <span style="background:#16A39B;color:#FFFFFF;border-radius:999px;padding:5px 14px;font-family:'Rubik',Arial,sans-serif;font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase">Diagnóstico</span>
+  </div>
+
+  <div style="padding:22px 52px 0 52px;display:flex;flex-direction:column;gap:16px;flex-grow:1">
+
+    <p style="font-size:13px;line-height:1.55"><b style="color:#0A2E36">¿Qué es y de dónde viene?</b> Es el vertimiento líquido generado al lavar marmitas, tanques de mezcla y utensilios de producción después de fabricar lotes pequeños y medianos de champú, acondicionador, crema corporal y jabón líquido. Hoy se descarga directo al alcantarillado público pasando solo por una trampa de grasas pequeña de cocina, insuficiente para el área industrial.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:9px">
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:11px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:9.5px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#0E7C76;margin-bottom:4px">Origen</p>
+        <p style="font-size:12px;line-height:1.35;font-weight:600;color:#0A2E36">Lavado de marmitas y utensilios</p>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:11px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:9.5px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#0E7C76;margin-bottom:4px">Volumen diario</p>
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:19px;font-weight:700;color:#0A2E36">6 m³/día</p>
+        <p style="font-size:11px;line-height:1.3">de descarga directa</p>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:11px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:9.5px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#0E7C76;margin-bottom:4px">Carga contaminante</p>
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:19px;font-weight:700;color:#0A2E36">5,7 kg DBO₅</p>
+        <p style="font-size:11px;line-height:1.3">y ~12,3 kg DQO al día</p>
+      </div>
+      <div style="background:#FAEBD2;border:1px solid #EBD4A8;border-radius:8px;padding:11px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:9.5px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#A3620F;margin-bottom:4px">Situación actual</p>
+        <p style="font-size:12px;line-height:1.35;font-weight:600;color:#0A2E36">Sin pretratamiento industrial</p>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:4px">Caracterización frente a la Resolución 631 de 2015</h3>
+      <p style="font-size:11px;line-height:1.4;color:#4E7276;margin-bottom:9px">Muestra puntual en la descarga (sin registro del lote lavado), comparada con el artículo 13 (jabones, detergentes y cosméticos) multiplicado por el factor 1,50 del artículo 16 para alcantarillado.</p>
+      <table style="width:100%;border-collapse:collapse;font-size:11.5px">
+        <thead>
+          <tr style="background:#0E7C76">
+            <th style="padding:8px 10px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:10px;letter-spacing:0.05em;text-transform:uppercase;width:34%">Parámetro analizado</th>
+            <th style="padding:8px 10px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:10px;letter-spacing:0.05em;text-transform:uppercase">Valor hallado</th>
+            <th style="padding:8px 10px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:10px;letter-spacing:0.05em;text-transform:uppercase">Límite</th>
+            <th style="padding:8px 10px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:10px;letter-spacing:0.05em;text-transform:uppercase">Estado normativo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background:#FFFFFF"><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">pH</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">8,3 unidades</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">5,00 a 9,00</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3"><b style="color:#0E7C76">Cumple</b> · dentro del rango</td></tr>
+          <tr><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">Temperatura</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">28 °C</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">≤ 40 °C</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3"><b style="color:#0E7C76">Cumple</b></td></tr>
+          <tr style="background:#FFFFFF"><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">DBO₅</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">950 mg/L</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">375 mg/L</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3"><b style="color:#B4530F">Incumple</b> · 2,53 veces</td></tr>
+          <tr><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">DQO</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">2.050 mg/L</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">750 mg/L</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3"><b style="color:#B4530F">Incumple</b> · 2,73 veces</td></tr>
+          <tr style="background:#FFFFFF"><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">Sólidos suspendidos (SST)</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">230 mg/L</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">120 mg/L</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3"><b style="color:#B4530F">Incumple</b> · 1,92 veces</td></tr>
+          <tr><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">Grasas y aceites</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">88 mg/L</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">22,5 mg/L</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3"><b style="color:#B4530F">Incumple</b> · 3,91 veces</td></tr>
+          <tr style="background:#FFFFFF"><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">Tensoactivos (SAAM)</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">41 mg/L</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3">10 mg/L</td><td style="padding:7px 10px;border-bottom:1px solid #D7E7E3"><b style="color:#B4530F">Incumple</b> · 4,10 veces</td></tr>
+          <tr><td style="padding:7px 10px;font-weight:600;color:#0A2E36">Metales pesados y microbiología</td><td style="padding:7px 10px">No medidos</td><td style="padding:7px 10px">Según insumos</td><td style="padding:7px 10px">Por verificar · falta línea base</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:9px">Cuántas veces supera el límite permitido</h3>
+      <div style="display:flex;flex-direction:column;gap:7px">
+        <div style="display:flex;align-items:center;gap:10px">
+          <span style="width:150px;font-size:11.5px;font-weight:600;color:#0A2E36">Tensoactivos (SAAM)</span>
+          <span style="position:relative;width:420px;height:16px;background:#DCEAE7;border-radius:8px"><span style="display:block;width:383px;height:16px;background:#C97A14;border-radius:8px"></span><span style="position:absolute;left:93px;top:-3px;width:2px;height:22px;background:#0A2E36"></span></span>
+          <span style="font-family:'Rubik',Arial,sans-serif;font-size:12px;font-weight:700;color:#0A2E36">4,10 ×</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <span style="width:150px;font-size:11.5px;font-weight:600;color:#0A2E36">Grasas y aceites</span>
+          <span style="position:relative;width:420px;height:16px;background:#DCEAE7;border-radius:8px"><span style="display:block;width:365px;height:16px;background:#C97A14;border-radius:8px"></span><span style="position:absolute;left:93px;top:-3px;width:2px;height:22px;background:#0A2E36"></span></span>
+          <span style="font-family:'Rubik',Arial,sans-serif;font-size:12px;font-weight:700;color:#0A2E36">3,91 ×</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <span style="width:150px;font-size:11.5px;font-weight:600;color:#0A2E36">DQO</span>
+          <span style="position:relative;width:420px;height:16px;background:#DCEAE7;border-radius:8px"><span style="display:block;width:255px;height:16px;background:#16A39B;border-radius:8px"></span><span style="position:absolute;left:93px;top:-3px;width:2px;height:22px;background:#0A2E36"></span></span>
+          <span style="font-family:'Rubik',Arial,sans-serif;font-size:12px;font-weight:700;color:#0A2E36">2,73 ×</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <span style="width:150px;font-size:11.5px;font-weight:600;color:#0A2E36">DBO₅</span>
+          <span style="position:relative;width:420px;height:16px;background:#DCEAE7;border-radius:8px"><span style="display:block;width:236px;height:16px;background:#16A39B;border-radius:8px"></span><span style="position:absolute;left:93px;top:-3px;width:2px;height:22px;background:#0A2E36"></span></span>
+          <span style="font-family:'Rubik',Arial,sans-serif;font-size:12px;font-weight:700;color:#0A2E36">2,53 ×</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <span style="width:150px;font-size:11.5px;font-weight:600;color:#0A2E36">Sólidos suspendidos</span>
+          <span style="position:relative;width:420px;height:16px;background:#DCEAE7;border-radius:8px"><span style="display:block;width:179px;height:16px;background:#16A39B;border-radius:8px"></span><span style="position:absolute;left:93px;top:-3px;width:2px;height:22px;background:#0A2E36"></span></span>
+          <span style="font-family:'Rubik',Arial,sans-serif;font-size:12px;font-weight:700;color:#0A2E36">1,92 ×</span>
+        </div>
+      </div>
+      <p style="font-size:10px;color:#4E7276;margin-top:7px">La línea vertical oscura marca el límite permitido (1,00 ×). Barras ámbar: incumplimiento superior a 3 veces.</p>
+    </div>
+
+    <div style="background:#FAEBD2;border-left:6px solid #C97A14;border-radius:0 8px 8px 0;padding:13px 18px">
+      <h3 style="font-size:12.5px;font-weight:700;color:#0A2E36;margin-bottom:5px">Impacto en el ambiente y en la salud (SST)</h3>
+      <p style="font-size:12px;line-height:1.5">El incumplimiento ocurre por el arrastre directo de producto cosmético y detergentes al lavar. <b style="color:#0A2E36">Ambientalmente</b>, las grasas taponan tuberías y los tensoactivos y la carga orgánica agotan el oxígeno del agua receptora. <b style="color:#0A2E36">En SST</b>, el lavado sin control genera pisos resbaladizos, salpicaduras químicas y contacto dérmico o inhalación de agentes limpiadores.</p>
+    </div>
+
+  </div>
+
+  <div style="padding:10px 52px 18px 52px;display:flex;justify-content:space-between;font-size:10px;color:#5B7E82;border-top:1px solid #D7E7E3">
+    <span>Fuente: Informe Integrador PGIR (UNIMINUTO, 2026) y Resolución 631 de 2015 (MADS)</span>
+    <span>Página 2 de 6</span>
+  </div>
+
+</div></div>
+<div class="page"><div style="width: 794px; height: 1123px; box-sizing: border-box; background: #F2F7F5; font-family: 'Public Sans', Verdana, sans-serif; color: #2F5257; display: flex; flex-direction: column">
+
+  <div style="background:#0A2E36;padding:18px 52px;display:flex;justify-content:space-between;align-items:center">
+    <h2 style="font-size:19px;font-weight:700;color:#FFFFFF">2. Ruta de las 9R y economía circular</h2>
+    <span style="background:#16A39B;color:#FFFFFF;border-radius:999px;padding:5px 14px;font-family:'Rubik',Arial,sans-serif;font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase">Prevención</span>
+  </div>
+
+  <div style="padding:22px 52px 0 52px;display:flex;flex-direction:column;gap:16px;flex-grow:1">
+
+    <p style="font-size:13px;line-height:1.55">Aplicar las 9R en vertimientos significa <b style="color:#0A2E36">actuar antes de que el contaminante toque el agua</b>. Ubicamos nuestras acciones desde la prevención en la fuente hasta la disposición final inevitable.</p>
+
+    <div style="display:flex;align-items:flex-end;gap:6px">
+      <div style="flex-grow:1;background:#16A39B;border-radius:8px 8px 0 0;padding:12px 8px;height:96px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:3px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:18px;font-weight:700;color:#FFFFFF">1</p>
+        <p style="font-size:11px;font-weight:600;color:#FFFFFF;line-height:1.25">Rechazar / Evitar</p>
+      </div>
+      <div style="flex-grow:1;background:#149B94;border-radius:8px 8px 0 0;padding:12px 8px;height:84px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:3px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:18px;font-weight:700;color:#FFFFFF">2</p>
+        <p style="font-size:11px;font-weight:600;color:#FFFFFF;line-height:1.25">Reducir</p>
+      </div>
+      <div style="flex-grow:1;background:#11908A;border-radius:8px 8px 0 0;padding:12px 8px;height:72px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:3px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:18px;font-weight:700;color:#FFFFFF">3</p>
+        <p style="font-size:11px;font-weight:600;color:#FFFFFF;line-height:1.25">Reutilizar</p>
+      </div>
+      <div style="flex-grow:1;background:#0F817C;border-radius:8px 8px 0 0;padding:12px 8px;height:60px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:3px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:18px;font-weight:700;color:#FFFFFF">4</p>
+        <p style="font-size:11px;font-weight:600;color:#FFFFFF;line-height:1.25">Tratar</p>
+      </div>
+      <div style="flex-grow:1;background:#0C6E6A;border-radius:8px 8px 0 0;padding:12px 8px;height:48px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:3px">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:18px;font-weight:700;color:#FFFFFF">5</p>
+        <p style="font-size:11px;font-weight:600;color:#FFFFFF;line-height:1.25">Disposición final</p>
+      </div>
+    </div>
+    <p style="font-size:10px;color:#4E7276;margin-top:-10px">Mayor altura = mayor prioridad. Nunca se salta a tratar sin haber rechazado y reducido antes.</p>
+
+    <table style="width:100%;border-collapse:collapse;font-size:11.5px">
+      <thead>
+        <tr style="background:#0E7C76">
+          <th style="padding:8px 10px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:10px;letter-spacing:0.05em;text-transform:uppercase;width:19%">Nivel en las 9R</th>
+          <th style="padding:8px 10px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:10px;letter-spacing:0.05em;text-transform:uppercase;width:41%">Acción en Belleza Natural Cosméticos S.A.S.</th>
+          <th style="padding:8px 10px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:10px;letter-spacing:0.05em;text-transform:uppercase">¿Por qué esa R y no una anterior?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#FFFFFF"><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">1. Rechazar / Evitar</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Sustituir agentes de limpieza agresivos por limpiadores menos nocivos y prohibir verter sobrantes de crema o jabón al desagüe.</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Es la prioridad absoluta: si el contaminante no entra al lavado, se elimina el riesgo químico y se evita generar carga orgánica.</td></tr>
+        <tr><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">2. Reducir</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Escurrir y raspar en seco las marmitas con raqueta antes de lavar, e instalar pistolas con corte automático (estimación: −25 % de DBO₅, por medir).</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Sigue a rechazar porque el lavado continúa siendo necesario, pero baja drásticamente el agua usada y los kilos de producto arrastrados.</td></tr>
+        <tr style="background:#FFFFFF"><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">3. Reutilizar</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Captar el agua del último enjuague (más limpia) para usarla como primer enjuague de prelavado del siguiente lote compatible.</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Va antes del tratamiento porque aprovecha el agua útil dentro del proceso productivo sin gastar insumos de depuración.</td></tr>
+        <tr><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0A2E36">4. Tratar (recuperar calidad)</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Conducir el efluente inevitable a trampa de grasa industrial, ecualización, coagulación-floculación y tratamiento biológico.</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Solo se aplica al agua que no se pudo evitar ni reutilizar, pues depurar carga concentrada es más costoso que prevenirla.</td></tr>
+        <tr style="background:#FFFFFF"><td style="padding:9px 10px;font-weight:600;color:#0A2E36">5. Disposición final</td><td style="padding:9px 10px;line-height:1.45">Descargar el agua tratada al alcantarillado cumpliendo la Res. 631 de 2015 y entregar los lodos retenidos a gestor autorizado.</td><td style="padding:9px 10px;line-height:1.45">Es el último eslabón inevitable: únicamente sale de la planta agua dentro de la norma y lodos con soporte legal.</td></tr>
+      </tbody>
+    </table>
+
+    <p style="font-size:10.5px;line-height:1.45;color:#4E7276"><b style="color:#0A2E36">Nota técnica:</b> las estrategias de reparar, restaurar y remanufacturar corresponden a bienes duraderos (equipos o envases rígidos) y no aplican a mezclas cosméticas líquidas ni a aguas de lavado.</p>
+
+    <div style="background:#D4EBE8;border-left:6px solid #16A39B;border-radius:0 8px 8px 0;padding:14px 18px">
+      <h3 style="font-size:12.5px;font-weight:700;color:#0A2E36;margin-bottom:5px">Aporte a la economía circular</h3>
+      <p style="font-size:12px;line-height:1.5">Al raspar en seco las marmitas antes de lavar, <b style="color:#0A2E36">recuperamos producto valioso</b> en lugar de desperdiciarlo por el sifón, mientras que el reúso del último enjuague cierra el ciclo interno del agua y reduce la presión sobre el alcantarillado de Buenaventura.</p>
+    </div>
+
+  </div>
+
+  <div style="padding:10px 52px 18px 52px;display:flex;justify-content:space-between;font-size:10px;color:#5B7E82;border-top:1px solid #D7E7E3">
+    <span>Fuente: Informe Integrador PGIR — Ruta de las 9R (UNIMINUTO, 2026)</span>
+    <span>Página 3 de 6</span>
+  </div>
+
+</div></div>
+<div class="page"><div style="width: 794px; height: 1123px; box-sizing: border-box; background: #F2F7F5; font-family: 'Public Sans', Verdana, sans-serif; color: #2F5257; display: flex; flex-direction: column">
+
+  <div style="background:#0A2E36;padding:18px 52px;display:flex;justify-content:space-between;align-items:center">
+    <h2 style="font-size:19px;font-weight:700;color:#FFFFFF">3. Tratar, destinar, vigilar y contingencias</h2>
+    <span style="background:#16A39B;color:#FFFFFF;border-radius:999px;padding:5px 14px;font-family:'Rubik',Arial,sans-serif;font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase">Control técnico</span>
+  </div>
+
+  <div style="padding:22px 52px 0 52px;display:flex;flex-direction:column;gap:15px;flex-grow:1">
+
+    <p style="font-size:12.5px;line-height:1.5">A diferencia de los residuos sólidos (que se separan en canecas blanco, negro y verde según la Res. 2184 de 2019), el agua de lavado requiere <b style="color:#0A2E36">conducción cerrada, tratamiento escalonado, soportes documentales y respuesta rápida</b> ante emergencias.</p>
+
+    <div>
+      <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:9px">Tren de tratamiento</h3>
+      <div style="display:flex;align-items:stretch;gap:7px">
+        <div style="flex-grow:1;flex-basis:0;background:#D4EBE8;border:1px solid #16A39B;border-radius:8px;padding:11px">
+          <p style="font-family:'Rubik',Arial,sans-serif;font-size:16px;font-weight:700;color:#0E7C76;margin-bottom:4px">1</p>
+          <h4 style="font-size:12px;font-weight:700;color:#0A2E36;margin-bottom:4px">Control en la fuente</h4>
+          <p style="font-size:11px;line-height:1.4">Raspado en seco con raqueta y pistolas de lavado con corte automático.</p>
+        </div>
+        <div style="display:flex;align-items:center;color:#16A39B;font-size:18px;font-weight:700">›</div>
+        <div style="flex-grow:1;flex-basis:0;background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:11px">
+          <p style="font-family:'Rubik',Arial,sans-serif;font-size:16px;font-weight:700;color:#0E7C76;margin-bottom:4px">2</p>
+          <h4 style="font-size:12px;font-weight:700;color:#0A2E36;margin-bottom:4px">Pretratamiento físico-químico</h4>
+          <p style="font-size:11px;line-height:1.4">Trampa de grasas industrial (reemplaza la pequeña de cocina), tanque de ecualización y coagulación-floculación.</p>
+        </div>
+        <div style="display:flex;align-items:center;color:#16A39B;font-size:18px;font-weight:700">›</div>
+        <div style="flex-grow:1;flex-basis:0;background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:11px">
+          <p style="font-family:'Rubik',Arial,sans-serif;font-size:16px;font-weight:700;color:#0E7C76;margin-bottom:4px">3</p>
+          <h4 style="font-size:12px;font-weight:700;color:#0A2E36;margin-bottom:4px">Tratamiento biológico</h4>
+          <p style="font-size:11px;line-height:1.4">Remoción secundaria de DBO₅, DQO y tensoactivos SAAM.</p>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:9px">Destino final con soporte</h3>
+      <div style="display:flex;gap:10px">
+        <div style="flex-grow:1;flex-basis:0;background:#FFFFFF;border:1px solid #CDE4E0;border-left:5px solid #16A39B;border-radius:0 8px 8px 0;padding:12px">
+          <h4 style="font-size:12px;font-weight:700;color:#0A2E36;margin-bottom:4px">Agua tratada</h4>
+          <p style="font-size:11.5px;line-height:1.45">Descarga controlada al alcantarillado público dentro de los límites de la Resolución 631 de 2015 (arts. 13 y 16).</p>
+        </div>
+        <div style="flex-grow:1;flex-basis:0;background:#FFFFFF;border:1px solid #EBD4A8;border-left:5px solid #C97A14;border-radius:0 8px 8px 0;padding:12px">
+          <h4 style="font-size:12px;font-weight:700;color:#0A2E36;margin-bottom:4px">Lodos y grasas retenidas</h4>
+          <p style="font-size:11.5px;line-height:1.45">Entrega a gestor autorizado con licencia ambiental vigente, exigiendo manifiesto y certificado de recolección y disposición. El gestor definitivo aún está por contratar.</p>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:9px">Monitoreo y criterio de decisión</h3>
+      <table style="width:100%;border-collapse:collapse;font-size:11.5px">
+        <tbody>
+          <tr style="background:#FFFFFF"><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;font-weight:600;color:#0E7C76;width:28%">Método y frecuencia</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Muestreo compuesto de 24 horas en el punto de descarga al alcantarillado, registrando exactamente qué lote se lavó, analizado por laboratorio acreditado (mensual al inicio y luego según desempeño). Además, medición única de línea base para metales pesados y microbiología.</td></tr>
+          <tr><td style="padding:9px 10px;font-weight:600;color:#0E7C76">Criterio de decisión</td><td style="padding:9px 10px;line-height:1.45">Si DBO₅ &gt; 375 mg/L o DQO &gt; 750 mg/L, revisar lavado en seco y pretratamiento y repetir análisis. Si hay metales sobre el límite, evaluar precipitación química.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:9px">Plan de contingencia</h3>
+      <div style="display:flex;gap:10px">
+        <div style="flex-grow:1;flex-basis:0;background:#FAEBD2;border:1px solid #EBD4A8;border-radius:8px;padding:12px">
+          <h4 style="font-size:12px;font-weight:700;color:#A3620F;margin-bottom:5px">Descarga fuera de límite</h4>
+          <ul style="font-size:11.5px;line-height:1.4;color:#2F5257">
+            <li>Detener el lavado del lote.</li>
+            <li>Retener el efluente en ecualización.</li>
+            <li>Corregir la falla antes de continuar.</li>
+            <li>Avisar a la empresa de alcantarillado.</li>
+          </ul>
+        </div>
+        <div style="flex-grow:1;flex-basis:0;background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:12px">
+          <h4 style="font-size:12px;font-weight:700;color:#0E7C76;margin-bottom:5px">Derrame de producto o lodos</h4>
+          <ul style="font-size:11.5px;line-height:1.4;color:#2F5257">
+            <li>Contener en sitio con material absorbente del kit antiderrames.</li>
+            <li>Evitar el ingreso al drenaje.</li>
+            <li>Recoger y manejar como residuo controlado.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#D4EBE8;border-left:6px solid #16A39B;border-radius:0 8px 8px 0;padding:13px 18px">
+      <h3 style="font-size:12.5px;font-weight:700;color:#0A2E36;margin-bottom:5px">Clave operativa para el monitoreo</h3>
+      <p style="font-size:12px;line-height:1.5">Registrar qué producto se lavó durante las 24 horas de muestreo (champú, crema o jabón) permite identificar <b style="color:#0A2E36">qué línea de producción dispara</b> las grasas o los tensoactivos y corregirla de inmediato.</p>
+    </div>
+
+  </div>
+
+  <div style="padding:10px 52px 18px 52px;display:flex;justify-content:space-between;font-size:10px;color:#5B7E82;border-top:1px solid #D7E7E3">
+    <span>Fuente: Informe Integrador PGIR — Plan de Acción y Anexo A (UNIMINUTO, 2026)</span>
+    <span>Página 4 de 6</span>
+  </div>
+
+</div></div>
+<div class="page"><div style="width: 794px; height: 1123px; box-sizing: border-box; background: #F2F7F5; font-family: 'Public Sans', Verdana, sans-serif; color: #2F5257; display: flex; flex-direction: column">
+
+  <div style="background:#0A2E36;padding:18px 52px;display:flex;justify-content:space-between;align-items:center">
+    <h2 style="font-size:19px;font-weight:700;color:#FFFFFF">4. Articulación con el SG-SST y eficacia</h2>
+    <span style="background:#C97A14;color:#FFFFFF;border-radius:999px;padding:5px 14px;font-family:'Rubik',Arial,sans-serif;font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase">Cierre obligatorio</span>
+  </div>
+
+  <div style="padding:22px 52px 0 52px;display:flex;flex-direction:column;gap:15px;flex-grow:1">
+
+    <p style="font-size:12.5px;line-height:1.5">Conforme al <b style="color:#0A2E36">Decreto 1072 de 2015</b> (art. 2.2.4.6.8, num. 7 y art. 2.2.4.6.24), las medidas entran al Plan de Trabajo Anual del SG-SST 2027 respetando la jerarquía de controles.</p>
+
+    <div style="display:flex;flex-direction:column;gap:6px;align-items:center">
+      <div style="width:100%;background:#16A39B;border-radius:8px;padding:10px 16px;box-sizing:border-box;display:flex;align-items:center;gap:12px">
+        <span style="font-family:'Rubik',Arial,sans-serif;font-size:15px;font-weight:700;color:#FFFFFF;width:18px">1</span>
+        <span><span style="display:block;font-family:'Rubik',Arial,sans-serif;font-size:12.5px;font-weight:700;color:#FFFFFF">Controles en la fuente e ingeniería</span><span style="display:block;font-size:11px;color:#E6F6F4">Raquetas, pistolas con corte automático y pretratamiento industrial.</span></span>
+      </div>
+      <div style="width:76%;background:#12918B;border-radius:8px;padding:10px 16px;box-sizing:border-box;display:flex;align-items:center;gap:12px">
+        <span style="font-family:'Rubik',Arial,sans-serif;font-size:15px;font-weight:700;color:#FFFFFF;width:18px">2</span>
+        <span><span style="display:block;font-family:'Rubik',Arial,sans-serif;font-size:12.5px;font-weight:700;color:#FFFFFF">Controles administrativos</span><span style="display:block;font-size:11px;color:#E6F6F4">Procedimientos de lavado en seco y capacitación.</span></span>
+      </div>
+      <div style="width:54%;background:#0F7A76;border-radius:8px;padding:10px 16px;box-sizing:border-box;display:flex;align-items:center;gap:12px">
+        <span style="font-family:'Rubik',Arial,sans-serif;font-size:15px;font-weight:700;color:#FFFFFF;width:18px">3</span>
+        <span><span style="display:block;font-family:'Rubik',Arial,sans-serif;font-size:12.5px;font-weight:700;color:#FFFFFF">Protección personal</span><span style="display:block;font-size:11px;color:#E6F6F4">Guantes, gafas y botas antideslizantes.</span></span>
+      </div>
+      <p style="font-size:10px;color:#4E7276;margin-top:2px">Los elementos de protección personal nunca se usan solos: son el último nivel de la jerarquía.</p>
+    </div>
+
+    <div>
+      <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:9px">Plan de Trabajo Anual SG-SST 2027 (vertimientos C6)</h3>
+      <table style="width:100%;border-collapse:collapse;font-size:11px">
+        <thead>
+          <tr style="background:#0E7C76">
+            <th style="padding:7px 8px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:9.5px;letter-spacing:0.05em;text-transform:uppercase;width:28%">Actividad</th>
+            <th style="padding:7px 8px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:9.5px;letter-spacing:0.05em;text-transform:uppercase;width:17%">Responsable</th>
+            <th style="padding:7px 8px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:9.5px;letter-spacing:0.05em;text-transform:uppercase;width:13%">Plazo</th>
+            <th style="padding:7px 8px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:9.5px;letter-spacing:0.05em;text-transform:uppercase;width:21%">Recursos</th>
+            <th style="padding:7px 8px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:9.5px;letter-spacing:0.05em;text-transform:uppercase">Seguimiento</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background:#FFFFFF"><td style="padding:8px;border-bottom:1px solid #D7E7E3;line-height:1.4;font-weight:600;color:#0A2E36">Dotar raquetas y pistolas de lavado con corte automático; ejecutar muestreo compuesto de 24 h.</td><td style="padding:8px;border-bottom:1px solid #D7E7E3;line-height:1.4">Jefe de producción y mantenimiento</td><td style="padding:8px;border-bottom:1px solid #D7E7E3;line-height:1.4">Feb a abr 2027</td><td style="padding:8px;border-bottom:1px solid #D7E7E3;line-height:1.4">Equipos y análisis de laboratorio (por cotizar)</td><td style="padding:8px;border-bottom:1px solid #D7E7E3;line-height:1.4">DBO₅ y DQO (mg/L); m³ de agua por lote</td></tr>
+          <tr><td style="padding:8px;border-bottom:1px solid #D7E7E3;line-height:1.4;font-weight:600;color:#0A2E36">Diseñar el pretratamiento: trampa industrial, ecualización y coagulación-floculación.</td><td style="padding:8px;border-bottom:1px solid #D7E7E3;line-height:1.4">Gerencia, con apoyo ambiental</td><td style="padding:8px;border-bottom:1px solid #D7E7E3;line-height:1.4">Diseño: mar 2027</td><td style="padding:8px;border-bottom:1px solid #D7E7E3;line-height:1.4">Estudio de diseño (por cotizar)</td><td style="padding:8px;border-bottom:1px solid #D7E7E3;line-height:1.4">Parámetros frente a la Res. 631 de 2015</td></tr>
+          <tr style="background:#FFFFFF"><td style="padding:8px;line-height:1.4;font-weight:600;color:#0A2E36">Capacitar en lavado en seco y ejecutar simulacro de derrame líquido.</td><td style="padding:8px;line-height:1.4">Responsable SG-SST y brigada</td><td style="padding:8px;line-height:1.4">Ene a jun 2027</td><td style="padding:8px;line-height:1.4">Tiempo de 38 trabajadores y kit antiderrames</td><td style="padding:8px;line-height:1.4">% de personal evaluado y simulacro realizado</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:4px">Medición de eficacia (indicadores de resultado)</h3>
+      <p style="font-size:11px;line-height:1.45;color:#4E7276;margin-bottom:10px">La eficacia no se mide por haber realizado reuniones, sino por el efecto comprobado sobre la contaminación del vertimiento (arts. 2.2.4.6.19 a 2.2.4.6.22 del Decreto 1072 de 2015).</p>
+
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:13px;display:flex;flex-direction:column;gap:11px">
+
+        <div>
+          <p style="font-size:12px;font-weight:600;color:#0A2E36;margin-bottom:6px">DBO₅ del vertimiento <span style="font-weight:400;color:#4E7276">· laboratorio acreditado (mg/L)</span></p>
+          <div style="display:flex;align-items:center;gap:9px;margin-bottom:5px">
+            <span style="width:92px;font-size:10.5px">Línea base</span>
+            <span style="display:block;width:176px;height:14px;background:#C97A14;border-radius:7px"></span>
+            <span style="font-family:'Rubik',Arial,sans-serif;font-size:11px;font-weight:700;color:#0A2E36">950 mg/L · 2,53 × el límite</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:9px">
+            <span style="width:92px;font-size:10.5px">Meta</span>
+            <span style="display:block;width:70px;height:14px;background:#16A39B;border-radius:7px"></span>
+            <span style="font-family:'Rubik',Arial,sans-serif;font-size:11px;font-weight:700;color:#0A2E36">≤ 375 mg/L · cumple Res. 631</span>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size:12px;font-weight:600;color:#0A2E36;margin-bottom:6px">DQO del vertimiento <span style="font-weight:400;color:#4E7276">· laboratorio acreditado (mg/L)</span></p>
+          <div style="display:flex;align-items:center;gap:9px;margin-bottom:5px">
+            <span style="width:92px;font-size:10.5px">Línea base</span>
+            <span style="display:block;width:380px;height:14px;background:#C97A14;border-radius:7px"></span>
+            <span style="font-family:'Rubik',Arial,sans-serif;font-size:11px;font-weight:700;color:#0A2E36">2.050 mg/L · 2,73 ×</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:9px">
+            <span style="width:92px;font-size:10.5px">Meta</span>
+            <span style="display:block;width:139px;height:14px;background:#16A39B;border-radius:7px"></span>
+            <span style="font-family:'Rubik',Arial,sans-serif;font-size:11px;font-weight:700;color:#0A2E36">≤ 750 mg/L · cumple Res. 631</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div style="padding:10px 52px 18px 52px;display:flex;justify-content:space-between;font-size:10px;color:#5B7E82;border-top:1px solid #D7E7E3">
+    <span>Fuente: Informe Integrador PGIR — Tablas 7 y 8 (UNIMINUTO, 2026) y Decreto 1072 de 2015</span>
+    <span>Página 5 de 6</span>
+  </div>
+
+</div></div>
+<div class="page"><div style="width: 794px; height: 1123px; box-sizing: border-box; background: #F2F7F5; font-family: 'Public Sans', Verdana, sans-serif; color: #2F5257; display: flex; flex-direction: column">
+
+  <div style="background:#0A2E36;padding:18px 52px;display:flex;justify-content:space-between;align-items:center">
+    <h2 style="font-size:19px;font-weight:700;color:#FFFFFF">5. Mi aporte a Buenaventura</h2>
+    <span style="background:#16A39B;color:#FFFFFF;border-radius:999px;padding:5px 14px;font-family:'Rubik',Arial,sans-serif;font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase">Compromiso local</span>
+  </div>
+
+  <div style="padding:22px 52px 0 52px;display:flex;flex-direction:column;gap:15px;flex-grow:1">
+
+    <div>
+      <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:6px">Problemática local que atiende</h3>
+      <p style="font-size:12.5px;line-height:1.5">Buenaventura tiene lluvias intensas, zonas de bajamar y fragilidad en su red de drenaje. En julio de 2024 un vendaval con fuertes lluvias <b style="color:#0A2E36">afectó a más de 20 barrios</b> del distrito (Occidente, 2024). En ese contexto, descargar vertimientos sin tratar con grasas, tensoactivos y alta carga orgánica agrava los reboses del alcantarillado y la contaminación de esteros y zonas costeras, exigiendo cumplimiento riguroso ante autoridades como la CVC y el EPA Buenaventura.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:9px">
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:12px;text-align:center">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:20px;font-weight:700;color:#C97A14">+20 barrios</p>
+        <p style="font-size:10.5px;line-height:1.35;margin-top:3px">afectados por el vendaval de julio de 2024</p>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:12px;text-align:center">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:20px;font-weight:700;color:#0A2E36">6 m³/día</p>
+        <p style="font-size:10.5px;line-height:1.35;margin-top:3px">van hoy al mismo alcantarillado sin pretratamiento</p>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #CDE4E0;border-radius:8px;padding:12px;text-align:center">
+        <p style="font-family:'Rubik',Arial,sans-serif;font-size:20px;font-weight:700;color:#0E7C76">CVC y EPA</p>
+        <p style="font-size:10.5px;line-height:1.35;margin-top:3px">autoridades que vigilan el cumplimiento</p>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="font-size:14px;font-weight:700;color:#0A2E36;margin-bottom:9px">Mi estrategia: 3 acciones viables como profesional SST</h3>
+      <table style="width:100%;border-collapse:collapse;font-size:11.5px">
+        <thead>
+          <tr style="background:#0E7C76">
+            <th style="padding:7px 10px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:9.5px;letter-spacing:0.05em;text-transform:uppercase;width:28%">Acción concreta</th>
+            <th style="padding:7px 10px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:9.5px;letter-spacing:0.05em;text-transform:uppercase;width:44%">Descripción operativa</th>
+            <th style="padding:7px 10px;color:#FFFFFF;font-family:'Rubik',Arial,sans-serif;font-weight:500;font-size:9.5px;letter-spacing:0.05em;text-transform:uppercase">Responsable y plazo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background:#FFFFFF"><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.4;font-weight:600;color:#0A2E36">1. Guía visual de raspado en seco y ahorro de agua</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Elaborar e instalar en el área de lavado una ficha plastificada paso a paso (raspar con raqueta, usar pistola de corte y reutilizar el último enjuague) para evitar el arrastre de producto.</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Profesional SST y Jefe de producción.<br>Febrero de 2027 (mes 1).</td></tr>
+          <tr><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.4;font-weight:600;color:#0A2E36">2. Lista de chequeo pre-descarga y registro de lotes</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Implementar un formato diario de inspección de la trampa de grasas y bitácora obligatoria del lote lavado antes de descargar al alcantarillado.</td><td style="padding:9px 10px;border-bottom:1px solid #D7E7E3;line-height:1.45">Profesional SST y Mantenimiento.<br>Marzo de 2027 (mes 2).</td></tr>
+          <tr style="background:#FFFFFF"><td style="padding:9px 10px;line-height:1.4;font-weight:600;color:#0A2E36">3. Jornada comunitaria “Cuidemos nuestros drenajes en época de lluvias”</td><td style="padding:9px 10px;line-height:1.45">Dictar una charla educativa en el barrio sobre cómo evitar verter aceites, detergentes concentrados y residuos a sifones y canales pluviales en Buenaventura.</td><td style="padding:9px 10px;line-height:1.45">Luis Fernando Trujillo (estudiante SST) con líderes locales.<br>Abril de 2027 (mes 3).</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="background:#FAEBD2;border-left:6px solid #C97A14;border-radius:0 8px 8px 0;padding:13px 18px">
+      <h3 style="font-size:12px;font-weight:700;color:#0A2E36;margin-bottom:5px">Declaración de uso de Inteligencia Artificial</h3>
+      <p style="font-size:11px;line-height:1.5">Se utilizó la herramienta de IA generativa Gemini el 2 de diciembre de 2026 para diagramar y redactar el borrador de esta cartilla digital a partir del Informe Integrador PGIR y la guía del curso. Todos los datos técnicos, cálculos y normas fueron verificados frente al informe corregido y la normativa oficial vigente. El estudiante asume la autoría y responsabilidad del contenido.</p>
+    </div>
+
+    <div>
+      <h3 style="font-size:12.5px;font-weight:700;color:#0A2E36;margin-bottom:7px">Referencias (APA 7.ª ed.)</h3>
+      <p style="font-size:10.5px;line-height:1.5;margin-bottom:4px">Ministerio de Ambiente y Desarrollo Sostenible. (2015). <i>Resolución 631 de 2015</i> (arts. 13 y 16). Normograma Cancillería de Colombia.</p>
+      <p style="font-size:10.5px;line-height:1.5;margin-bottom:4px">Ministerio del Trabajo. (2015). <i>Decreto 1072 de 2015: Decreto Único Reglamentario del Sector Trabajo</i>.</p>
+      <p style="font-size:10.5px;line-height:1.5;margin-bottom:4px">Occidente. (2024, 10 de julio). <i>Emergencia en Buenaventura por fuertes lluvias</i>. https://occidente.co/regionales/valle-del-cauca/emergencia-en-buenaventura-por-fuertes-lluvias/</p>
+      <p style="font-size:10.5px;line-height:1.5">Sánchez, T. L., &amp; Trujillo, L. F. (2026). <i>Entrega final del proyecto integrador: Belleza Natural Cosméticos S.A.S.</i> UNIMINUTO Buenaventura.</p>
+    </div>
+
+  </div>
+
+  <div style="padding:10px 52px 18px 52px;display:flex;justify-content:space-between;font-size:10px;color:#5B7E82;border-top:1px solid #D7E7E3">
+    <span>Cartilla Individual GIR · Luis Fernando Trujillo Valarezo · UNIMINUTO 2026</span>
+    <span>Página 6 de 6</span>
+  </div>
+
+</div></div>
+</div>
+<script>
+
+(function(){
+  function fit(){
+    var w = document.getElementById('wrap').clientWidth - 8;
+    var s = Math.min(1, w / 794);
+    document.querySelectorAll('.page').forEach(function(p){
+      p.style.transform = s < 1 ? 'scale(' + s + ')' : '';
+      p.style.height = s < 1 ? (1123 * s) + 'px' : '';
+      p.style.marginBottom = s < 1 ? (-(1123 - 1123 * s)) + 'px' : '';
+    });
+  }
+  window.addEventListener('resize', fit);
+  fit();
+})();
+
+</script>
+</body>
+</html>
