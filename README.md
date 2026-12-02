@@ -4,8 +4,7 @@ Cartilla digital de **Gestión Integral de Residuos**: manejo del agua de lavado
 y utensilios (Corriente C6 — Residuos líquidos) en Belleza Natural Cosméticos S.A.S.,
 Buenaventura, Valle del Cauca.
 
-- **Presentación (10 diapositivas):** https://valarezofelisa-del.github.io/diaposictiva/
-- **Cartilla (6 páginas):** https://valarezofelisa-del.github.io/diaposictiva/cartilla/
+**Ver la presentación:** https://valarezofelisa-del.github.io/diaposictiva/
 
 ## Datos del trabajo
 
@@ -19,12 +18,8 @@ Buenaventura, Valle del Cauca.
 
 ## Cómo usarlo
 
-En la presentación: flechas ← → para avanzar, **F** pantalla completa, **N** notas del
-orador, **Ctrl+P** exporta a PDF. Se puede enlazar a una diapositiva concreta añadiendo
-`#slide-4` a la URL.
-
-En la cartilla: se desplaza hacia abajo y el botón *Imprimir / PDF* genera las 6 páginas
-en tamaño A4.
+Flechas ← → para avanzar, **F** pantalla completa, **N** notas del orador, **Ctrl+P**
+exporta a PDF. Se puede enlazar a una diapositiva concreta añadiendo `#slide-4` a la URL.
 
 ## Referencias
 
